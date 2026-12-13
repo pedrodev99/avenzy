@@ -1,29 +1,71 @@
 :root {
-    /* Cores da marca */
-    --azul: #142B3B;
-    --verde: #19B89A;
-    --verde-claro: #EAF4F1;
+  /* Cores da marca */
+  --azul: #142b3b;
+  --verde: #19b89a;
+  --verde-claro: #eaf4f1;
 
-    /* Cores básicas */
-    --branco: #FFFFFF;
-    --cinza: #64748B;
-    --borda: #E2E8F0;
+  /* Cores básicas */
+  --branco: #ffffff;
+  --cinza: #64748b;
+  --borda: #e2e8f0;
 
-    /* Tema claro */
-    --fundo: #F5F7FA;
-    --card: #FFFFFF;
-    --texto: #142B3B;
+  /* Tema claro */
+  --fundo: #f5f7fa;
+  --card: #ffffff;
+  --texto: #142b3b;
 
-    /* Tema escuro */
-    --fundo-escuro: #0D1923;
-    --card-escuro: #1A2B38;
-    --texto-escuro: #F5F7FA;
-    --cinza-escuro: #A8BAC6;
-    --borda-escura: #304351;
+  /* Tema escuro */
+  --fundo-escuro: #0d1923;
+  --card-escuro: #1a2b38;
+  --texto-escuro: #f5f7fa;
+  --cinza-escuro: #a8bac6;
+  --borda-escura: #304351;
 
-    /* Cores financeiras */
-    --sucesso: #16A36A;
-    --erro: #DC5252;
-    --alerta: #D99432;
-    --info: #3976D2;
+  /* Cores financeiras */
+  --sucesso: #16a36a;
+  --erro: #dc5252;
+  --alerta: #d99432;
+  --info: #3976d2;
+}
+
+body {
+  display: grid;
+  margin: 0;
+  background-color: var(--fundo);
+  color: var(--texto);
+  grid-template-columns: 250px 1fr;
+  grid-template-rows: auto 1fr;
+  min-height: 100vh;
+}
+
+aside {
+  background-color: var(--fundo-escuro);
+  color: var(--texto-escuro);
+  grid-row: 1 / span 2;
+  padding: 1rem;
+}
+
+nav ul {
+  padding: 8px 8px 8px 0;
+}
+
+nav li {
+  list-style: none;
+}
+
+nav a {
+  padding: 6px 5px;
+  display: block;
+  text-decoration: none;
+  color: var(--texto-escuro);
+}
+
+nav a.ativo, nav a:hover {
+    background-color: var(--verde);
+    border-radius: 4px;
+    color: var(--texto);
+}
+
+header {
+  padding: 1rem;
 }
