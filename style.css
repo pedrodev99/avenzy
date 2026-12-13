@@ -29,7 +29,7 @@
 }
 
 body {
-    font-family: 'Inter', sans-serif;
+  font-family: "Inter", sans-serif;
   display: grid;
   margin: 0;
   background-color: var(--fundo);
@@ -47,7 +47,7 @@ aside {
 }
 
 aside img {
-    max-width: 100%;
+  max-width: 100%;
 }
 
 nav ul {
@@ -65,10 +65,11 @@ nav a {
   color: var(--texto-escuro);
 }
 
-nav a.ativo, nav a:hover {
-    background-color: var(--verde);
-    border-radius: 4px;
-    color: var(--texto);
+nav a.ativo,
+nav a:hover {
+  background-color: var(--verde);
+  border-radius: 4px;
+  color: var(--texto);
 }
 
 header {
@@ -76,5 +77,5 @@ header {
 }
 
 input {
-    font-family: inherit;
+  font-family: inherit;
 }
