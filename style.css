@@ -29,6 +29,7 @@
 }
 
 body {
+    font-family: 'Inter', sans-serif;
   display: grid;
   margin: 0;
   background-color: var(--fundo);
@@ -72,4 +73,8 @@ nav a.ativo, nav a:hover {
 
 header {
   padding: 1rem;
+}
+
+input {
+    font-family: inherit;
 }
