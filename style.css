@@ -1,0 +1,29 @@
+:root {
+    /* Cores da marca */
+    --azul: #142B3B;
+    --verde: #19B89A;
+    --verde-claro: #EAF4F1;
+
+    /* Cores básicas */
+    --branco: #FFFFFF;
+    --cinza: #64748B;
+    --borda: #E2E8F0;
+
+    /* Tema claro */
+    --fundo: #F5F7FA;
+    --card: #FFFFFF;
+    --texto: #142B3B;
+
+    /* Tema escuro */
+    --fundo-escuro: #0D1923;
+    --card-escuro: #1A2B38;
+    --texto-escuro: #F5F7FA;
+    --cinza-escuro: #A8BAC6;
+    --borda-escura: #304351;
+
+    /* Cores financeiras */
+    --sucesso: #16A36A;
+    --erro: #DC5252;
+    --alerta: #D99432;
+    --info: #3976D2;
+}
